@@ -1,4 +1,7 @@
-# 지승현
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="지승현, 의료 데이터를 다루는 백엔드를 만듭니다. MediCode에서 31만 행의 대체 약 후보를 찾는 시간을 3.4초에서 0.1초로 줄였습니다.">
+</picture>
 
 건양대학교 의료IT공학과에서 공부하며 병원과 의료 데이터를 다루는 백엔드를 만듭니다. 2027년 2월 졸업 예정입니다.
 
