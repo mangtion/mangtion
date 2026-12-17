@@ -5,7 +5,7 @@
 
 <p align="center">
 건양대학교 의료IT공학과 지승현입니다. 2027년 2월 졸업 예정입니다.<br>
-<b>프로젝트 10개</b> · <b>수상 5회</b> (대상 1회, 우수상 4회)
+<b>프로젝트 12개</b> · <b>수상 5회</b> (대상 1회, 우수상 4회)
 </p>
 
 ## 프로젝트 한눈에 보기
@@ -21,7 +21,9 @@
 | [**태스크 캘린더**](#태스크-캘린더)<br>윈도우·안드로이드 위젯 | 2026.12<br>개인 | 전체 | **윈도우·안드로이드 동작** |
 | [**이순신 서바이버**](#이순신-서바이버)<br>탑다운 생존 게임 | 2026.07 ~ 08<br>개인 | 전체 | **테스트 154개 통과** |
 | [**hand-lab**](#hand-lab)<br>손바닥 생체인증 실험 | 2026.03<br>개인 | 전체 | **EER 3.42%** |
+| [**주식 대시보드**](#주식-대시보드)<br>미국 주식 시세 웹 앱 | 2026.07 ~ 08<br>개인 | 전체 | **시세 API 2개 연결** |
 | [**온빵 SQLD 노트**](#온빵-sqld-노트)<br>이야기로 읽는 SQL | 2026.10<br>개인 | 전체 | **20일 분량 완성** |
+| [**만다라트**](#만다라트)<br>9×9 목표 관리 웹 페이지 | 2026.10<br>개인 | 전체 | **설치 없이 파일 하나** |
 
 이름을 누르면 아래 설명으로, 설명의 그림을 누르면 저장소로 이동합니다. [수상과 발표](#수상과-발표)는 맨 아래에 있습니다.
 
@@ -258,6 +260,32 @@
 
 ---
 
+## 주식 대시보드
+
+<a href="https://github.com/mangtion/stock-dashboard"><img src="./assets/projects/stock.png" width="100%" alt="주식 대시보드: 미국 주식의 시세와 차트, 투자의견, 실적, 뉴스를 한 화면에서 보는 웹 앱입니다."></a>
+
+<table>
+<tr><th width="120" align="left">개요</th><td width="780">미국 주식의 시세와 차트, 투자의견, 실적, 뉴스를 한 화면에서 보는 웹 앱입니다.</td></tr>
+<tr><th width="120" align="left">기간</th><td width="780">2026.07 ~ 2026.08 (KDT 풀스택 과정 과제)</td></tr>
+<tr><th width="120" align="left">팀</th><td width="780">개인</td></tr>
+<tr><th width="120" align="left">목적</th><td width="780">외부 API와 실시간 데이터를 다루며 React와 Next.js를 익힙니다.</td></tr>
+<tr><th width="120" align="left">주요 기능</th><td width="780">• 종목 검색, 최근 1개월 종가 차트<br>• 시세 카드와 실시간 체결가 전광판<br>• 투자의견, 실적, 뉴스, 관심 종목 저장</td></tr>
+<tr><th width="120" align="left">어려웠던 점</th><td width="780">시세를 받던 Finnhub의 무료 요금제로는 차트에 쓸 일별 시세를 받을 수 없었습니다.</td></tr>
+<tr><th width="120" align="left">해결</th><td width="780">차트만 Yahoo Finance에서 받고, 서버에서 같은 형식으로 바꿔 화면에 넘겼습니다.</td></tr>
+<tr><th width="120" align="left">결과</th><td width="780">AI와 함께 구현하면서 찾아 고친 오류를 <a href="https://github.com/mangtion/stock-dashboard/blob/main/docs/CODE_REVIEW.md">코드 검토 기록</a>으로 남겼습니다. 전광판의 API 키가 브라우저에 노출되는 문제는 남아 있습니다.</td></tr>
+<tr><th width="120" align="left">사용 기술</th><td width="780">
+<img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&amp;logoColor=white" height="22" alt="Next.js">
+<img src="https://img.shields.io/badge/React-087EA4?logo=react&amp;logoColor=white" height="22" alt="React">
+<img src="https://img.shields.io/badge/Tailwind_CSS-0891B2?logo=tailwindcss&amp;logoColor=white" height="22" alt="Tailwind CSS">
+<img src="https://img.shields.io/badge/Zustand-4B5563?style=flat" height="22" alt="Zustand">
+<img src="https://img.shields.io/badge/Recharts-4B5563?style=flat" height="22" alt="Recharts">
+</td></tr>
+</table>
+
+<p align="right"><a href="https://github.com/mangtion/stock-dashboard"><b>주식 대시보드 저장소 보기 →</b></a></p>
+
+---
+
 ## 온빵 SQLD 노트
 
 <a href="https://github.com/mangtion/SQLD_study"><img src="./assets/projects/sqld.png" width="100%" alt="온빵 SQLD 노트: 빵집 인턴 다온이가 선배에게 SQL을 배우는 20일 이야기로 정리한 SQLD 1·2과목 노트입니다."></a>
@@ -278,6 +306,28 @@
 </table>
 
 <p align="right"><a href="https://github.com/mangtion/SQLD_study"><b>온빵 SQLD 노트 저장소 보기 →</b></a></p>
+
+---
+
+## 만다라트
+
+<a href="https://github.com/mangtion/mandalart"><img src="./assets/projects/mandalart.png" width="100%" alt="만다라트: 핵심목표 1개, 세부목표 8개, 실천과제 64개를 9×9 표로 정리하는 웹 페이지입니다."></a>
+
+<table>
+<tr><th width="120" align="left">개요</th><td width="780">핵심목표 1개, 세부목표 8개, 실천과제 64개를 9×9 표로 정리하는 웹 페이지입니다.</td></tr>
+<tr><th width="120" align="left">기간</th><td width="780">2026.10</td></tr>
+<tr><th width="120" align="left">팀</th><td width="780">개인</td></tr>
+<tr><th width="120" align="left">목적</th><td width="780">큰 목표를 바로 할 수 있는 일로 나누고 얼마나 했는지 봅니다.</td></tr>
+<tr><th width="120" align="left">주요 기능</th><td width="780">• 실천과제마다 완료 표시, 기한, 메모<br>• 블록별 진행률과 전체 진행률<br>• 이미지로 저장, 텍스트 백업과 불러오기</td></tr>
+<tr><th width="120" align="left">결과</th><td width="780">HTML 파일 하나로 만들었습니다. 설치 없이 브라우저로 열리고, 내용은 그 브라우저에 저장됩니다.</td></tr>
+<tr><th width="120" align="left">사용 기술</th><td width="780">
+<img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&amp;logoColor=white" height="22" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-663399?logo=css&amp;logoColor=white" height="22" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-8A7500?logo=javascript&amp;logoColor=white" height="22" alt="JavaScript">
+</td></tr>
+</table>
+
+<p align="right"><a href="https://github.com/mangtion/mandalart"><b>만다라트 저장소 보기 →</b></a></p>
 
 ---
 
