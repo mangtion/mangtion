@@ -18,6 +18,7 @@
 | [**SEED**](#seed)<br>현미경 영상 분석 | 2026.03 ~ 06<br>5명 | CM · 데이터 전처리 | **산출물 21개 관리** |
 | [**STRAVERLY**](#straverly)<br>하코다테 여행 모바일 웹 | 2026.02<br>한·일 혼성팀 | 서비스 구현 | **워크숍 우수상** |
 | [**룸부킹**](#룸부킹)<br>강의실 예약 웹 서비스 | 2025.09 ~ 11<br>팀 프로젝트 | PM · AWS 배포 · AI 연동 | **챗봇까지 AWS 연동** |
+| [**간 메시 전처리**](#간-메시-전처리)<br>L-POT의 간 데이터 준비 | 2025.08 ~ 12<br>6명 (L-POT) | 간 전처리 | **데이터 41배로 늘림** |
 | [**태스크 캘린더**](#태스크-캘린더)<br>윈도우·안드로이드 위젯 | 2026.12<br>개인 | 전체 | **윈도우·안드로이드 동작** |
 | [**이순신 서바이버**](#이순신-서바이버)<br>탑다운 생존 게임 | 2026.07 ~ 08<br>개인 | 전체 | **테스트 154개 통과** |
 | [**hand-lab**](#hand-lab)<br>손바닥 생체인증 실험 | 2026.03<br>개인 | 전체 | **EER 3.42%** |
@@ -25,7 +26,7 @@
 | [**온빵 SQLD 노트**](#온빵-sqld-노트)<br>이야기로 읽는 SQL | 2026.10<br>개인 | 전체 | **20일 분량 완성** |
 | [**만다라트**](#만다라트)<br>9×9 목표 관리 웹 페이지 | 2026.10<br>개인 | 전체 | **설치 없이 파일 하나** |
 
-이름을 누르면 아래 설명으로, 설명의 그림을 누르면 저장소로 이동합니다. [수상과 발표](#수상과-발표)는 맨 아래에 있습니다.
+이름을 누르면 아래 설명으로 이동합니다. 팀 프로젝트는 설명의 그림을 누르면 저장소가 열리고, 개인 프로젝트 저장소는 비공개입니다. [수상과 발표](#수상과-발표)는 맨 아래에 있습니다.
 
 ---
 
@@ -189,9 +190,33 @@
 
 ---
 
+## 간 메시 전처리
+
+<a href="https://github.com/mangtion/liver-mesh-preprocessing"><img src="./assets/projects/livermesh.png" width="100%" alt="간 메시 전처리: L-POT에서 맡은 간 전처리 노트북입니다. 간과 결절의 3D 메시를 결절 분류 모델의 학습 데이터로 바꿉니다."></a>
+
+<table>
+<tr><th width="120" align="left">개요</th><td width="780">L-POT에서 맡은 간 전처리 노트북입니다. 간과 결절의 3D 메시를 결절 분류 모델의 학습 데이터로 바꿉니다.</td></tr>
+<tr><th width="120" align="left">기간</th><td width="780">2025.08 ~ 2025.12 (L-POT 기간)</td></tr>
+<tr><th width="120" align="left">팀</th><td width="780">6명 (L-POT)</td></tr>
+<tr><th width="120" align="left">목적</th><td width="780">간마다 정점 수가 다른 3D 메시를 모델에 넣을 수 있는 같은 크기의 배열로 맞춥니다.</td></tr>
+<tr><th width="120" align="left">주요 기능</th><td width="780">• 가장 가까운 결절과의 거리로 정점마다 결절 여부 표시<br>• 간마다 정점 2,674개, 특징 7개로 통일<br>• 크기를 0.80~1.20배로 바꿔 데이터 늘리기</td></tr>
+<tr><th width="120" align="left">내 역할</th><td width="780"><b>간 전처리 구현</b></td></tr>
+<tr><th width="120" align="left">결과</th><td width="780">간 하나로 크기가 다른 데이터 <b>41개</b>를 만듭니다. 의료 데이터는 저장소에 없습니다.</td></tr>
+<tr><th width="120" align="left">사용 기술</th><td width="780">
+<img src="https://img.shields.io/badge/Python-3776AB?logo=python&amp;logoColor=white" height="22" alt="Python">
+<img src="https://img.shields.io/badge/Open3D-4B5563?style=flat" height="22" alt="Open3D">
+<img src="https://img.shields.io/badge/SciPy-4B5563?style=flat" height="22" alt="SciPy">
+<img src="https://img.shields.io/badge/Jupyter_Notebook-F37626?logo=jupyter&amp;logoColor=white" height="22" alt="Jupyter Notebook">
+</td></tr>
+</table>
+
+<p align="right"><a href="https://github.com/mangtion/liver-mesh-preprocessing"><b>간 메시 전처리 저장소 보기 →</b></a></p>
+
+---
+
 ## 태스크 캘린더
 
-<a href="https://github.com/mangtion/task-calendar"><img src="./assets/projects/calendar.png" width="100%" alt="태스크 캘린더: Notion 데이터베이스 하나를 윈도우 바탕화면과 안드로이드 홈 화면 위젯에서 함께 쓰는 캘린더입니다."></a>
+<img src="./assets/projects/calendar.png" width="100%" alt="태스크 캘린더: Notion 데이터베이스 하나를 윈도우 바탕화면과 안드로이드 홈 화면 위젯에서 함께 쓰는 캘린더입니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">Notion 데이터베이스 하나를 윈도우 바탕화면과 안드로이드 홈 화면 위젯에서 함께 쓰는 캘린더입니다.</td></tr>
@@ -211,13 +236,13 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/task-calendar"><b>태스크 캘린더 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
 ## 이순신 서바이버
 
-<a href="https://github.com/mangtion/game-unity"><img src="./assets/projects/game.png" width="100%" alt="이순신 서바이버: 임진왜란을 무대로, 몰려오는 적 사이에서 살아남는 탑다운 게임입니다. 웹으로 만든 시제품을 Unity 6로 옮겼습니다."></a>
+<img src="./assets/projects/game.png" width="100%" alt="이순신 서바이버: 임진왜란을 무대로, 몰려오는 적 사이에서 살아남는 탑다운 게임입니다. 웹으로 만든 시제품을 Unity 6로 옮겼습니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">임진왜란을 무대로, 몰려오는 적 사이에서 살아남는 탑다운 게임입니다. 웹으로 만든 시제품을 Unity 6로 옮겼습니다.</td></tr>
@@ -232,13 +257,13 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/game-unity"><b>이순신 서바이버 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
 ## hand-lab
 
-<a href="https://github.com/mangtion/hand-lab"><img src="./assets/projects/handlab.png" width="100%" alt="hand-lab: 손바닥 사진과 정맥 이미지를 함께 써서 본인인지 판별하는 생체인증 실험입니다."></a>
+<img src="./assets/projects/handlab.png" width="100%" alt="hand-lab: 손바닥 사진과 정맥 이미지를 함께 써서 본인인지 판별하는 생체인증 실험입니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">손바닥 사진과 정맥 이미지를 함께 써서 본인인지 판별하는 생체인증 실험입니다.</td></tr>
@@ -256,13 +281,13 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/hand-lab"><b>hand-lab 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
 ## 주식 대시보드
 
-<a href="https://github.com/mangtion/stock-dashboard"><img src="./assets/projects/stock.png" width="100%" alt="주식 대시보드: 미국 주식의 시세와 차트, 투자의견, 실적, 뉴스를 한 화면에서 보는 웹 앱입니다."></a>
+<img src="./assets/projects/stock.png" width="100%" alt="주식 대시보드: 미국 주식의 시세와 차트, 투자의견, 실적, 뉴스를 한 화면에서 보는 웹 앱입니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">미국 주식의 시세와 차트, 투자의견, 실적, 뉴스를 한 화면에서 보는 웹 앱입니다.</td></tr>
@@ -272,7 +297,7 @@
 <tr><th width="120" align="left">주요 기능</th><td width="780">• 종목 검색, 최근 1개월 종가 차트<br>• 시세 카드와 실시간 체결가 전광판<br>• 투자의견, 실적, 뉴스, 관심 종목 저장</td></tr>
 <tr><th width="120" align="left">어려웠던 점</th><td width="780">시세를 받던 Finnhub의 무료 요금제로는 차트에 쓸 일별 시세를 받을 수 없었습니다.</td></tr>
 <tr><th width="120" align="left">해결</th><td width="780">차트만 Yahoo Finance에서 받고, 서버에서 같은 형식으로 바꿔 화면에 넘겼습니다.</td></tr>
-<tr><th width="120" align="left">결과</th><td width="780">AI와 함께 구현하면서 찾아 고친 오류를 <a href="https://github.com/mangtion/stock-dashboard/blob/main/docs/CODE_REVIEW.md">코드 검토 기록</a>으로 남겼습니다. 전광판의 API 키가 브라우저에 노출되는 문제는 남아 있습니다.</td></tr>
+<tr><th width="120" align="left">결과</th><td width="780">AI와 함께 구현하면서 찾아 고친 오류를 코드 검토 기록으로 남겼습니다. 전광판의 API 키가 브라우저에 노출되는 문제는 남아 있습니다.</td></tr>
 <tr><th width="120" align="left">사용 기술</th><td width="780">
 <img src="https://img.shields.io/badge/Next.js-000000?logo=nextdotjs&amp;logoColor=white" height="22" alt="Next.js">
 <img src="https://img.shields.io/badge/React-087EA4?logo=react&amp;logoColor=white" height="22" alt="React">
@@ -282,13 +307,13 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/stock-dashboard"><b>주식 대시보드 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
 ## 온빵 SQLD 노트
 
-<a href="https://github.com/mangtion/SQLD_study"><img src="./assets/projects/sqld.png" width="100%" alt="온빵 SQLD 노트: 빵집 인턴 다온이가 선배에게 SQL을 배우는 20일 이야기로 정리한 SQLD 1·2과목 노트입니다."></a>
+<img src="./assets/projects/sqld.png" width="100%" alt="온빵 SQLD 노트: 빵집 인턴 다온이가 선배에게 SQL을 배우는 20일 이야기로 정리한 SQLD 1·2과목 노트입니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">빵집 인턴 다온이가 선배에게 SQL을 배우는 20일 이야기로 정리한 SQLD 1·2과목 노트입니다.</td></tr>
@@ -305,13 +330,13 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/SQLD_study"><b>온빵 SQLD 노트 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
 ## 만다라트
 
-<a href="https://github.com/mangtion/mandalart"><img src="./assets/projects/mandalart.png" width="100%" alt="만다라트: 핵심목표 1개, 세부목표 8개, 실천과제 64개를 9×9 표로 정리하는 웹 페이지입니다."></a>
+<img src="./assets/projects/mandalart.png" width="100%" alt="만다라트: 핵심목표 1개, 세부목표 8개, 실천과제 64개를 9×9 표로 정리하는 웹 페이지입니다.">
 
 <table>
 <tr><th width="120" align="left">개요</th><td width="780">핵심목표 1개, 세부목표 8개, 실천과제 64개를 9×9 표로 정리하는 웹 페이지입니다.</td></tr>
@@ -327,7 +352,7 @@
 </td></tr>
 </table>
 
-<p align="right"><a href="https://github.com/mangtion/mandalart"><b>만다라트 저장소 보기 →</b></a></p>
+<p align="right">비공개 저장소</p>
 
 ---
 
